@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>A co-scientist for protein design</title>
+<meta name="claude:search" content="A 25-slide research talk by Kristina Gagalova on using open-weight AI agents as a co-scientist for protein design in crop disease research. Viewers swipe or use arrow keys to move through slides, open a thumbnail grid, or go fullscreen. It looks like a dark presentation player with a cream slide on stage. Also called a slide deck, seminar talk or presentation viewer.">
+<style>
+:root{--bg:#0b1416;--ink:#e8efee;--dim:#8ba3a2;--teal:#2f9c93;--line:#1c2b2d}
+*{box-sizing:border-box}
+html,body{margin:0;height:100%}
+body{background:var(--bg);color:var(--ink);font:400 15px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif;overflow:hidden}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.bar{position:fixed;left:0;right:0;z-index:5;display:flex;align-items:center;gap:14px;padding:10px 18px;pointer-events:none}
+.bar>*{pointer-events:auto}
+.top{top:0}
+.brand{font-weight:600;letter-spacing:.01em}
+.brand span{color:var(--dim);font-weight:400}
+.spacer{flex:1}
+.count{color:var(--dim);font-variant-numeric:tabular-nums;font-size:13px}
+</style>
+<div class="bar top">
+  <div class="brand">A co-scientist for protein design <span>· Kristina Gagalova</span></div>
+  <div class="spacer"></div>
+  <div class="count"><b id="num">1</b> / 25</div>
+</div>
+
+<style>
+.deck{display:flex;height:100%;overflow-x:auto;overflow-y:hidden;scroll-snap-type:x mandatory;scrollbar-width:none}
+.deck::-webkit-scrollbar{display:none}
+.slide{min-width:100%;flex:0 0 100%;scroll-snap-align:center;display:grid;place-items:center;padding:52px 56px}
+.frame{position:relative;width:100%;max-width:calc((100vh - 112px) * 16 / 9);aspect-ratio:16/9;border-radius:6px;overflow:hidden;box-shadow:0 18px 50px rgba(0,0,0,.55);outline:1px solid rgba(255,255,255,.08)}
+.frame img.layer{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity .3s ease}
+.frame img.layer.on{opacity:1}
+.dots{display:flex;gap:5px;align-items:center;margin-left:10px}
+.dots i{width:6px;height:6px;border-radius:50%;background:var(--line);display:block}
+.dots i.on{background:var(--teal)}
+.ov{position:absolute;z-index:9;visibility:hidden}
+.ov.gif{left:63.16%;top:31.35%;width:27.77%;height:38.64%;object-fit:contain;background:#fff}
+.ov.vid{left:57.68%;top:50.12%;width:28.35%;height:29.81%;object-fit:fill;background:#000}
+@media (max-width:700px){.slide{padding:46px 12px}}
+</style>
+<div class="deck" id="deck"><section class="slide" id="slide-1"><div class="frame"><img class="layer" src="slides/f-01.jpg" alt="Slide 1: A co-scientist for protein design" style="z-index:0" fetchpriority="high"></div></section><section class="slide" id="slide-2"><div class="frame"><img class="layer" src="slides/f-02.jpg" alt="Slide 2: What to expect" style="z-index:0" fetchpriority="high"></div></section><section class="slide" id="slide-3"><div class="frame"><img class="layer" src="slides/f-03.jpg" alt="Slide 3: Intro and Bioinformatics" style="z-index:0" loading="lazy"></div></section><section class="slide" id="slide-4"><div class="frame"><img class="layer" src="slides/f-04.jpg" alt="Slide 4: What is Bioinformatics" style="z-index:0" loading="lazy"><img class="layer" src="slides/f-05.jpg" alt="" style="z-index:1" loading="lazy"><img class="layer" src="slides/f-06.jpg" alt="" style="z-index:2" loading="lazy"></div></section><section class="slide" id="slide-5"><div class="frame"><img class="layer" src="slides/f-07.jpg" alt="Slide 5: Three phases of AI in bioinformatics" style="z-index:0" loading="lazy"><img class="layer" src="slides/f-08.jpg" alt="" style="z-index:1" loading="lazy"></div></section><section class="slide" id="slide-6"><div class="frame"><img class="layer" src="slides/f-09.jpg" alt="Slide 6: Breakthrough in protein design" style="z-index:0" loading="lazy"></div></section><section class="slide" id="slide-7"><div class="frame"><img class="layer" src="slides/f-10.jpg" alt="Slide 7: Generative models: the 2024 Chemistry Nobel recognized structure design" style="z-index:0" loading="lazy"></div></section><section class="slide" id="slide-8"><div class="frame"><img class="layer" src="slides/f-11.jpg" alt="Slide 8: How RFdiffusion generates a protein backbone" style="z-index:0" loading="lazy"><img class="ov gif" data-slide="8" data-from="0" src="slides/diffusion.gif" alt="Reverse diffusion from noise to a folded protein backbone"></div></section><section class="slide" id="slide-9"><div class="frame"><img class="layer" src="slides/f-12.jpg" alt="Slide 9: Did the designed protein form a six-subunit ring?" style="z-index:0" loading="lazy"></div></section><section class="slide" id="slide-10"><div class="frame"><img class="layer" src="slides/f-13.jpg" alt="Slide 10: Anthropic and its commitment to bioinformatics" style="z-index:0" loading="lazy"></div></section><section class="slide" id="slide-11"><div class="frame"><img class="layer" src="slides/f-14.jpg" alt="Slide 11: Protein design for crop protein research" style="z-index:0" loading="lazy"></div></section><section class="slide" id="slide-12"><div class="frame"><img class="layer" src="slides/f-15.jpg" alt="Slide 12: Protein design for crop protein research" style="z-index:0" loading="lazy"><img class="layer" src="slides/f-16.jpg" alt="" style="z-index:1" loading="lazy"><img class="layer" src="slides/f-17.jpg" alt="" style="z-index:2" loading="lazy"><video class="ov vid" data-slide="12" data-from="1" src="slides/boltz2.mp4" muted loop playsinline preload="metadata" aria-label="Boltz-2 predicted structure rotating alongside the experimental structure of the AVR-Pik effector bound to the OsHIPP19 HMA domain"></video></div></section><section class="slide" id="slide-13"><div class="frame"><img class="layer" src="slides/f-18.jpg" alt="Slide 13: The co-scientist" style="z-index:0" loading="lazy"><img class="layer" src="slides/f-19.jpg" alt="" style="z-index:1" loading="lazy"><img class="layer" src="slides/f-20.jpg" alt="" style="z-index:2" loading="lazy"><img class="layer" src="slides/f-21.jpg" alt="" style="z-index:3" loading="lazy"><img class="layer" src="slides/f-22.jpg" alt="" style="z-index:4" loading="lazy"></div></section><section class="slide" id="slide-14"><div class="frame"><img class="layer" src="slides/f-23.jpg" alt="Slide 14: Co-scientist pipeline" style="z-index:0" loading="lazy"></div></section><section class="slide" id="slide-15"><div class="frame"><img class="layer" src="slides/f-24.jpg" alt="Slide 15: Learning from the unexplored design space" style="z-index:0" loading="lazy"></div></section><section class="slide" id="slide-16"><div class="frame"><img class="layer" src="slides/f-25.jpg" alt="Slide 16: Most protein designs fail, but their data remain valuable" style="z-index:0" loading="lazy"></div></section><section class="slide" id="slide-17"><div class="frame"><img class="layer" src="slides/f-26.jpg" alt="Slide 17: Learning from failures to refine the design space" style="z-index:0" loading="lazy"></div></section><section class="slide" id="slide-18"><div class="frame"><img class="layer" src="slides/f-27.jpg" alt="Slide 18: Identifying the parameters that drive design success" style="z-index:0" loading="lazy"></div></section><section class="slide" id="slide-19"><div class="frame"><img class="layer" src="slides/f-28.jpg" alt="Slide 19: Proposed AI-guided design pipeline" style="z-index:0" loading="lazy"></div></section><section class="slide" id="slide-20"><div class="frame"><img class="layer" src="slides/f-29.jpg" alt="Slide 20: Where the frontier models are no longer suitable for me" style="z-index:0" loading="lazy"><img class="layer" src="slides/f-30.jpg" alt="" style="z-index:1" loading="lazy"><img class="layer" src="slides/f-31.jpg" alt="" style="z-index:2" loading="lazy"><img class="layer" src="slides/f-32.jpg" alt="" style="z-index:3" loading="lazy"><img class="layer" src="slides/f-33.jpg" alt="" style="z-index:4" loading="lazy"></div></section><section class="slide" id="slide-21"><div class="frame"><img class="layer" src="slides/f-34.jpg" alt="Slide 21: Perspectives on AI for scientific research" style="z-index:0" loading="lazy"></div></section><section class="slide" id="slide-22"><div class="frame"><img class="layer" src="slides/f-35.jpg" alt="Slide 22: The debate I am stepping into" style="z-index:0" loading="lazy"><img class="layer" src="slides/f-36.jpg" alt="" style="z-index:1" loading="lazy"></div></section><section class="slide" id="slide-23"><div class="frame"><img class="layer" src="slides/f-37.jpg" alt="Slide 23: What about AI – my own opinion" style="z-index:0" loading="lazy"><img class="layer" src="slides/f-38.jpg" alt="" style="z-index:1" loading="lazy"><img class="layer" src="slides/f-39.jpg" alt="" style="z-index:2" loading="lazy"><img class="layer" src="slides/f-40.jpg" alt="" style="z-index:3" loading="lazy"><img class="layer" src="slides/f-41.jpg" alt="" style="z-index:4" loading="lazy"><img class="layer" src="slides/f-42.jpg" alt="" style="z-index:5" loading="lazy"></div></section><section class="slide" id="slide-24"><div class="frame"><img class="layer" src="slides/f-43.jpg" alt="Slide 24: References" style="z-index:0" loading="lazy"></div></section><section class="slide" id="slide-25"><div class="frame"><img class="layer" src="slides/f-44.jpg" alt="Slide 25: Acknowledgements" style="z-index:0" loading="lazy"></div></section></div>
+
+<style>
+.nav{position:fixed;top:0;bottom:0;width:16%;z-index:4;border:0;opacity:0;transition:opacity .2s}
+.nav:hover{opacity:1}
+.nav.prev{left:0}.nav.next{right:0}
+.chev{display:grid;place-items:center;width:40px;height:40px;margin:auto;border-radius:50%;background:rgba(255,255,255,.1);font-size:20px}
+.bot{bottom:0;flex-direction:column;align-items:stretch;gap:8px}
+.track{display:flex;gap:3px;height:3px}
+.seg{flex:1;background:var(--line);border-radius:2px;overflow:hidden}
+.seg i{display:block;height:100%;width:0;background:var(--teal);transition:width .25s}
+.tools{display:flex;align-items:center;gap:6px}
+.tools button,.tools a{color:var(--dim);font-size:13px;padding:6px 10px;border-radius:6px;text-decoration:none}
+.tools button:hover,.tools a:hover{color:var(--ink);background:rgba(255,255,255,.07)}
+.sect{color:var(--dim);font-size:13px}
+.sect b{color:var(--teal);font-weight:600}
+</style>
+<button class="nav prev" id="prev" aria-label="Previous slide"><span class="chev">‹</span></button>
+<button class="nav next" id="next" aria-label="Next slide"><span class="chev">›</span></button>
+<div class="bar bot">
+  <div class="track" id="track"></div>
+  <div class="tools">
+    <span class="sect" id="sect"></span><span class="dots" id="dots"></span>
+    <div class="spacer"></div>
+    <button id="grid">Overview</button>
+    <button id="full">Fullscreen</button>
+    <a href="A_CoScientist_for_Protein_Design.pdf">PDF</a>
+  </div>
+</div>
+
+<style>
+.sheetview{position:fixed;inset:0;z-index:9;background:rgba(7,15,16,.97);overflow:auto;padding:28px;display:none}
+.sheetview.on{display:block}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:16px;max-width:1400px;margin:0 auto}
+.card{border:0;padding:0;text-align:left}
+.card img{width:100%;border-radius:4px;display:block;outline:1px solid var(--line);transition:outline-color .15s}
+.card:hover img{outline:2px solid var(--teal)}
+.card p{margin:6px 2px 0;font-size:12px;color:var(--dim);line-height:1.35}
+.card b{color:var(--ink)}
+.closex{position:sticky;top:0;float:right;font-size:22px;color:var(--dim)}
+</style>
+<div class="sheetview" id="sheetview"><button class="closex" id="closex" aria-label="Close overview">✕</button><div class="grid" id="grid-inner"></div></div>
+
+<script>
+const FRAMES = [1, 1, 1, 3, 2, 1, 1, 1, 1, 1, 1, 3, 5, 1, 1, 1, 1, 1, 1, 5, 1, 2, 6, 1, 1];
+const N = FRAMES.length;
+const TITLES = ["A co-scientist for protein design", "What to expect", "Intro and Bioinformatics", "What is Bioinformatics", "Three phases of AI in bioinformatics", "Breakthrough in protein design", "Generative models: the 2024 Chemistry Nobel", "How RFdiffusion generates a protein backbone", "Did the designed protein form a six-subunit ring?", "Anthropic and its commitment to bioinformatics", "Protein design for crop protein research", "Protein design for crop protein research", "The co-scientist", "Co-scientist pipeline", "Learning from the unexplored design space", "Most protein designs fail, but their data remain valuable", "Learning from failures to refine the design space", "Identifying the parameters that drive design success", "Proposed AI-guided design pipeline", "Where the frontier models are no longer suitable for me", "Perspectives on AI for scientific research", "The debate I am stepping into", "What about AI \u2013 my own opinion", "Acknowledgements"];
+const SECTIONS = [["Opening",1,2],["Intro and bioinformatics",3,5],["Breakthrough in protein design",6,10],["Protein design for crop research",11,13],["Co-scientist pipeline",14,20],["Perspectives on AI",21,25]];
+const GIF = 8, pad = n => String(n).padStart(2,"0");
+const deck = document.getElementById("deck");
+const steps = new Array(N+1).fill(0);
+let cur = 1;
+
+const track = document.getElementById("track");
+track.innerHTML = SECTIONS.map(()=>'<div class="seg"><i></i></div>').join("");
+const segs = [...track.querySelectorAll("i")];
+const gridInner = document.getElementById("grid-inner");
+gridInner.innerHTML = Array.from({length:N},(_,i)=>{
+  const n=i+1, extra = FRAMES[i]>1 ? ` · ${FRAMES[i]} builds` : "";
+  return `<button class="card" data-n="${n}"><img src="thumbs/t-${pad(n)}.jpg" alt="" loading="lazy"><p><b>${pad(n)}</b> ${TITLES[i]}${extra}</p></button>`;
+}).join("");
+
+const layersOf = n => [...document.querySelectorAll(`#slide-${n} .layer`)];
+function paintSlide(n){
+  layersOf(n).forEach((el,k)=>el.classList.toggle("on", k<=steps[n]));
+}
+function paint(){
+  document.getElementById("num").textContent = cur;
+  try{ if(location.hash !== "#slide-"+cur) history.replaceState(null,"","#slide-"+cur); }catch(_){}
+  SECTIONS.forEach(([name,a,b],k)=>{
+    const done = cur>=b ? 1 : cur<a ? 0 : (cur-a+1)/(b-a+1);
+    segs[k].style.width = (done*100)+"%";
+  });
+  const s = SECTIONS.find(([,a,b])=>cur>=a&&cur<=b);
+  document.getElementById("sect").innerHTML = s ? `<b>${s[0]}</b>` : "";
+  const d = document.getElementById("dots");
+  d.innerHTML = FRAMES[cur-1]>1 ? Array.from({length:FRAMES[cur-1]},(_,k)=>`<i class="${k<=steps[cur]?"on":""}"></i>`).join("") : "";
+  document.querySelectorAll(".ov").forEach(el=>{
+    const show = (cur === +el.dataset.slide) && (steps[cur] >= +(el.dataset.from||0));
+    el.style.visibility = show ? "visible" : "hidden";
+    if(el.tagName === "VIDEO"){
+      if(show){ if(el.paused){ try{ el.currentTime = 0; }catch(_){} el.play().catch(()=>{}); } }
+      else el.pause();
+    }
+  });
+  paintSlide(cur);
+}
+function go(n, smooth=true, atEnd=false){
+  n = Math.min(N, Math.max(1, n));
+  if(n!==cur){ steps[n] = atEnd ? FRAMES[n-1]-1 : 0; }
+  cur = n;
+  document.getElementById("slide-"+cur).scrollIntoView({behavior:smooth?"smooth":"auto",inline:"center",block:"nearest"});
+  paint();
+}
+function next(){ if(steps[cur] < FRAMES[cur-1]-1){ steps[cur]++; paint(); } else go(cur+1); }
+function prev(){ if(steps[cur] > 0){ steps[cur]--; paint(); } else go(cur-1,true,true); }
+
+let tick;
+deck.addEventListener("scroll",()=>{
+  clearTimeout(tick);
+  tick=setTimeout(()=>{
+    const n = Math.round(deck.scrollLeft/deck.clientWidth)+1;
+    if(n>=1&&n<=N&&n!==cur){ cur=n; paint(); }
+  },60);
+},{passive:true});
+
+document.getElementById("prev").onclick = prev;
+document.getElementById("next").onclick = next;
+const sheet = document.getElementById("sheetview");
+document.getElementById("grid").onclick = ()=>sheet.classList.add("on");
+document.getElementById("closex").onclick = ()=>sheet.classList.remove("on");
+gridInner.onclick = e=>{ const b=e.target.closest(".card"); if(!b) return; sheet.classList.remove("on"); go(+b.dataset.n,false); };
+document.getElementById("full").onclick = async ()=>{
+  try{ document.fullscreenElement ? await document.exitFullscreen() : await document.documentElement.requestFullscreen(); }catch(_){}
+};
+addEventListener("keydown",e=>{
+  if(e.key==="Escape"){ sheet.classList.remove("on"); return; }
+  if(sheet.classList.contains("on")) return;
+  const k=e.key;
+  if(k==="ArrowRight"||k==="PageDown"||k===" "){ e.preventDefault(); next(); }
+  else if(k==="ArrowLeft"||k==="PageUp"){ e.preventDefault(); prev(); }
+  else if(k==="ArrowDown"){ e.preventDefault(); go(cur+1); }
+  else if(k==="ArrowUp"){ e.preventDefault(); go(cur-1); }
+  else if(k==="Home"){ e.preventDefault(); go(1); }
+  else if(k==="End"){ e.preventDefault(); go(N); }
+  else if(k==="o"||k==="O"){ sheet.classList.add("on"); }
+});
+addEventListener("hashchange",()=>{ const m=/^#slide-(\d+)$/.exec(location.hash); if(m&&+m[1]!==cur) go(+m[1]); });
+const st=/^#slide-(\d+)$/.exec(location.hash);
+for(let n=1;n<=N;n++) paintSlide(n);
+requestAnimationFrame(()=>{ go(st?+st[1]:1,false); });
+</script>
+</body>
+</html>
